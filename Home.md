@@ -9,5 +9,5 @@ MicroSCOPE is a framework originally designed for "APE-like" BSM searches within
 
 This framework doesn't assume that you will follow this pattern (nor should you, necessarily!) but hopefully provides the tools to do so, and the framework to add any extra tools you might want to use.
 
-For a simple, minimal example going through the basic ideas of modules and data manipulation within MicroSCOPE, see the tutorial.
+For a simple, minimal example going through the basic ideas of modules and data manipulation within MicroSCOPE, see the [[Tutorial]].
 
