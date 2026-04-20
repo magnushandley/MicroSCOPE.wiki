@@ -65,6 +65,10 @@ Approach 1)
 Approach 2) 
 
 (if you've tried approach 1, comment out or remove your changes)
+* Uncomment the following block \
+`for (const auto& op : logicConfigs) {                                   `\
+    `df_int = LogicRegistry::Instance().Apply(df_int, op);               `\
+`}  ` 
 * Add the following to your config file:
 
 `# Logical operations`\
@@ -72,4 +76,6 @@ Approach 2)
 
 `Slimmer.Operation.square_energy.Type define_expression` \
 `Slimmer.Operation.square_energy.Expression NeutrinoEnergy2 * NeutrinoEnergy2`
+
+* Re-compile and run
 
