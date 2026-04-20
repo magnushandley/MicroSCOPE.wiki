@@ -23,3 +23,16 @@ Get and build minimal uscope
 
 Which hopefully builds the repository for you!
 
+Now let's actually do something.
+
+For this example, we'll use a single HNL ntuple for 150 MeV HNLs decaying with pi0's as the visible final state in MicroBooNE.
+This can be found here: `/exp/uboone/data/users/mhandley/surprise_hnlgen/fullproduction/central_value/150_pi0_RHC_CV_surprise.root`
+
+Your first task is to slim the file to only include five branches: 
+* The run number (`run`)
+* The subrun number (`sub`)
+* The event number (`evt`)
+* Whether the event contains a slice satisfying the pandora neutrino slice selection (`slice_orig_pass_id`)
+* The reconstructed energy on the Y plane (`NeutrinoEnergy2`)
+
+To do this, modify the empty `tutorial_config.cfg` file, adding in the input file name, an output file name, a sample label (given that this is signal, maybe call it something like 150_MeV_pi0_signal) the variables you want to keep (separated by spaces) and a label for the run number (take your pick!).
