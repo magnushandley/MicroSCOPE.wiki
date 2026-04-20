@@ -54,7 +54,7 @@ The way _I_ manipulate data with MicroSCOPE typically leverages the power of ROO
 
 Here, we're going to leverage the .Define function which allows you to add a new column to the RDF. The syntax for this (check the documentation for more complex usage) takes either a simple ROOT expression, or a lambda function, and therefore allows you to perform almost any operation across the tree structure.
 
-Let's define a new column, corresponding to the energy squared. We're going to do this in two ways within MicroSCOPE. First, we'll do this within the module itself so you can see what's going on, and then I'll show you how to move the logic out into a config file you aren't faffing about with the module itself all the time.
+Let's define a new column, corresponding to the energy squared. We're going to do this in two ways within MicroSCOPE. First, we'll do this within the module itself so you can see what's going on, and then I'll show you how to move the logic out into a config file, so you aren't faffing about with the module itself all the time.
 
 Approach 1)
 
