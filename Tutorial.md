@@ -35,4 +35,11 @@ Your first task is to slim the file to only include five branches:
 * Whether the event contains a slice satisfying the pandora neutrino slice selection (`slice_orig_pass_id`)
 * The reconstructed energy on the Y plane (`NeutrinoEnergy2`)
 
-To do this, modify the empty `tutorial_config.cfg` file, adding in the input file name, an output file name, a sample label (given that this is signal, maybe call it something like 150_MeV_pi0_signal) the variables you want to keep (separated by spaces) and a label for the run number (take your pick!).
+To do this, modify the empty `MicroSCOPE/config/tutorial_slimmer_config.cfg` file, adding in the input file name, an output file name, a sample label (given that this is signal, maybe call it something like 150_MeV_pi0_signal) the variables you want to keep (separated by spaces), a label for the run number (take your pick!), and the tree (for PELEE files, `nuselection/NeutrinoSelectionFilter`).
+
+To run:
+
+`cd run`
+`./run_slimmer ../../config/tutorial_slimmer_config.cfg`
+
+Then using your favourite TTree viewer tool, check that it has slimmed as you expect!
