@@ -39,7 +39,7 @@ To do this, modify the empty `MicroSCOPE/config/tutorial_slimmer_config.cfg` fil
 
 To run:
 
-`cd run`
-`./run_slimmer ../../config/tutorial_slimmer_config.cfg`
+* `cd run`
+* `./run_slimmer ../../config/tutorial_slimmer_config.cfg`
 
 Then using your favourite TTree viewer tool, check that it has slimmed as you expect!
