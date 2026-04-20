@@ -56,7 +56,20 @@ Here, we're going to leverage the .Define function which allows you to add a new
 
 Let's define a new column, corresponding to the energy squared. We're going to do this in two ways within MicroSCOPE. First, we'll do this within the module itself so you can see what's going on, and then I'll show you how to move the logic out into a config file you aren't faffing about with the module itself all the time.
 
-Approach 1) 
+Approach 1)
+
 * Uncomment the line `df_int = df_int.Define("new_variable", "expression or lambda function");`, replace `new_variable` with something like `"energy_squared"`, and the expression with `"NeutrinoEnergy2 * NeutrinoEnergy2"`.
 * Add the new variable into the `.Keep` field of the config (otherwise it will delete your nice new variable!)
 * Recompile and re-run
+
+Approach 2) 
+
+(if you've tried approach 1, comment out or remove your changes)
+* Add the following to your config file:
+
+`# Logical operations`\
+`Slimmer.Operations square_energy`
+
+`Slimmer.Operation.square_energy.Type define_expression` \
+`Slimmer.Operation.square_energy.Expression NeutrinoEnergy2 * NeutrinoEnergy2`
+
