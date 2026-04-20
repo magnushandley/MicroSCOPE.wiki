@@ -75,6 +75,7 @@ Approach 2)
 `Slimmer.Operations square_energy`
 
 `Slimmer.Operation.square_energy.Type define_expression` \
+`Slimmer.Operation.square_energy.Output energy_squared`\
 `Slimmer.Operation.square_energy.Expression NeutrinoEnergy2 * NeutrinoEnergy2`
 
 * Re-compile and run
