@@ -23,10 +23,14 @@ Get and build minimal uscope
 
 Which hopefully builds the repository for you!
 
-Now let's actually do something.
+Now let's actually do something!
+
+## The Slimmer Module
 
 For this example, we'll use a single HNL ntuple for 150 MeV HNLs decaying with pi0's as the visible final state in MicroBooNE.
 This can be found here: `/exp/uboone/data/users/mhandley/surprise_hnlgen/fullproduction/central_value/150_pi0_RHC_CV_surprise.root`
+
+### Basic slimming
 
 Your first task is to slim the file to only include five branches: 
 * The run number (`run`)
@@ -42,4 +46,17 @@ To run:
 * `cd run`
 * `./run_slimmer ../../config/tutorial_slimmer_config.cfg`
 
-Then using your favourite TTree viewer tool, check that it has slimmed as you expect!
+Then, using your favourite TTree viewer tool, check that it has slimmed as you expect!
+
+### Derived varaibles
+
+The way _I_ manipulate data with MicroSCOPE typically leverages the power of ROOTs [RDataFrame (RDF) objects](https://root.cern/doc/v632/classROOT_1_1RDataFrame.html). These allow almost arbitrary manipulation, are well vectorised and efficient. 
+
+Here, we're going to leverage the .Define function which allows you to add a new column to the RDF. The syntax for this (check the documentation for more complex usage) takes either a simple ROOT expression, or a lambda function, and therefore allows you to perform almost any operation across the tree structure.
+
+Let's define a new column, corresponding to the energy squared. We're going to do this in two ways within MicroSCOPE. First, we'll do this within the module itself so you can see what's going on, and then I'll show you how to move the logic out into a config file you aren't faffing about with the module itself all the time.
+
+Approach 1) 
+* Uncomment the line `df_int = df_int.Define("new_variable", "expression or lambda function");`, replace `new_variable` with something like `"energy_squared"`, and the expression with `"NeutrinoEnergy2 * NeutrinoEnergy2"`.
+* Add the new variable into the `.Keep` field of the config (otherwise it will delete your nice new variable!)
+* Recompile and re-run
