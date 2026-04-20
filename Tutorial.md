@@ -48,7 +48,7 @@ To run:
 
 Then, using your favourite TTree viewer tool, check that it has slimmed as you expect!
 
-### Derived varaibles
+### Derived variables
 
 The way _I_ manipulate data with MicroSCOPE typically leverages the power of ROOTs [RDataFrame (RDF) objects](https://root.cern/doc/v632/classROOT_1_1RDataFrame.html). These allow almost arbitrary manipulation, are well vectorised and efficient. 
 
