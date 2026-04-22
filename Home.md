@@ -11,3 +11,14 @@ This framework doesn't assume that you will follow this pattern (nor should you,
 
 For a simple, minimal example going through the basic ideas of modules and data manipulation within MicroSCOPE, see the [[Tutorial]].
 
+Design philosophy
+* MicroSCOPE is intended to be extendable and modular - modules can be run separately or in any sequence. 
+* The vector between modules is the ROOT TTree.
+* Physics - specific choices should be kept out of core modules, and in config files as much as possible.
+* The framework itself shouldn't assume the analyser wants to do things in the normal way - creativity is encouraged!
+
+Documentation for some standard modules can be found below:
+* [[The Slimmer Module]]
+* [[The Preselection Module]]
+* [[CLs limit setting/histogram fitting]]
+
