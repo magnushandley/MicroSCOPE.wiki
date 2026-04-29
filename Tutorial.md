@@ -80,3 +80,19 @@ Approach 2)
 
 * Re-compile and run
 
+## The Preselection Module
+
+To start with, let's just get the preselection module to do what it says on the tin: _selection_. We'll play with how to get nice plots, and compute systematics for those plots later.
+
+Start with the `tutorial_preselection_config.cfg` file.
+
+* Add one input file: for this, use the output of the slimmer from before as your input here.
+* Decide what you want your output file to be called, add the tree name (like in the slimmer), and add a run label
+* Add a label for the sample (this is only used for the plotting, so could be whatever you want!)
+* Add a sample type: these actually dictate how the sample is treated for systematics calculations and plotting later, so matters a bit more. The acceptable sample types are `beamoff`, `overlay`, `dirt`, `signal`, and `data`. This sample is signal.
+* Add a sample weight. This is generally dictated by POT scaling and is a global scale factor applied per sample when plotting. In this case just put 1.0
+
+Now add a cut! The RDF cut parsing accepts all the standard expressions you might use in a TTree::Draw command. Here, let's do a very simple cut by requiring that there was a neutrino slice in the event. For this add `slice_orig_pass_id == 1` to the `Preselection.Cuts` field. If you wanted to add more than one, these should be separated by commas.
+
+Re-compile and re-run!
+
