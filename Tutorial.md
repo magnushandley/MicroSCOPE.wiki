@@ -28,7 +28,7 @@ Now let's actually do something!
 ## The Slimmer Module
 
 For this example, we'll use a single HNL ntuple for 150 MeV HNLs decaying with pi0's as the visible final state in MicroBooNE.
-This can be found here: `/exp/uboone/data/users/mhandley/surprise_hnlgen/fullproduction/central_value/150_pi0_RHC_CV_surprise.root`
+This can be found here: `/exp/uboone/data/users/mhandley/uscope_tutorial/150_pi0_RHC_CV_tutorial.root`
 
 ### Basic slimming
 
