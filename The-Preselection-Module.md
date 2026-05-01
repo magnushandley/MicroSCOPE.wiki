@@ -1,0 +1,1 @@
+The primary function of the module is to apply cuts through `RDF::Filter` commands, but it also serves an important role in producing plots and evaluating the impact of systematics and the data/MC agreement of variables used to train a BDT. 
