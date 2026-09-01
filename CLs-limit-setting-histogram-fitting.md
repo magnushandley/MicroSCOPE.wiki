@@ -28,7 +28,7 @@ not disable nuisance parameters.
 | Nominal-template statistics | Signal, overlay, dirt, beam-off | `ActivateStatError`, Poisson constraint, 1% threshold | Bin-local |
 | Interaction model | Overlay | Covariance eigenmode `HistoSys` | Across bins within one physical channel |
 | Flux | Overlay | Covariance eigenmode `HistoSys` | Across bins within one physical channel |
-| Hadron reinteraction | Overlay | Covariance eigenmode `HistoSys` | Across bins within one physical channel |
+| Reinteractions | Overlay | Covariance eigenmode `HistoSys` | Across bins within one physical channel |
 | Background detector variations | Overlay | Added to the overlay covariance before diagonalisation | Across bins within one physical channel |
 | Signal detector variations | Signal | Independently diagonalised `HistoSys` | Across bins within one physical channel |
 | Signal normalisation | Signal | `OverallSys` | Channels sharing the built-in nuisance name |
@@ -116,7 +116,7 @@ branch mapping is currently fixed in `HistFitModule::Initialise`:
 | --- | --- | --- | --- |
 | Interaction model | `weightsGenie` | `weight_cv_untuned` | `weight_cv` |
 | Flux | `weightsPPFX` | `weight_cv_noppfx` | `weight_cv` |
-| Hadron reinteraction | `weightsReint` | `weight_cv` | `weight_cv` |
+| Reinteractions | `weightsReint` | `weight_cv` | `weight_cv` |
 
 For a valid encoded universe weight, an event contributes
 
@@ -453,16 +453,16 @@ channel labels.
 
 The following are not part of the current fit model:
 
-- signal multisim uncertainties;
-- dirt shape systematics beyond the shared normalisation uncertainty;
-- beam-off normalisation or shape systematics;
-- a separately profiled overlay normalisation nuisance;
-- an active luminosity/POT nuisance;
-- cross-channel covariance for overlay multisims or background/signal detector
-  variations;
-- subtraction of finite MC statistics from multisim or detector covariance
-  estimates; and
-- configuration-driven multisim branch names, detector uncertainty cap, dirt
+- Signal multisim uncertainties
+- Dirt shape systematics beyond the shared normalisation uncertainty
+- Beam-off normalisation or shape systematics
+- A separately profiled overlay normalisation nuisance
+- An active luminosity/POT nuisance
+- Cross-channel covariance for overlay multisims or background/signal detector
+  variations
+- Subtraction of finite MC statistics from multisim or detector covariance
+  estimates
+- Configuration-driven multisim branch names, detector uncertainty cap, dirt
   uncertainty, or signal normalisation values.
 
 ## Relevant implementation locations
