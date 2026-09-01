@@ -1,4 +1,4 @@
-# Systematic uncertainties in `HistFitModule`
+## Systematic uncertainties in `HistFitModule`
 
 `HistFitModule` builds a binned, simultaneous likelihood with ROOT
 HistFactory. The central idea is to keep the event-level construction of an
