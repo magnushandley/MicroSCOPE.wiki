@@ -20,5 +20,6 @@ Design philosophy
 Documentation for some standard modules can be found below:
 * [[The Slimmer Module]]
 * [[The Preselection Module]]
+* [[Python or non-uSCOPE Wrapper Module]]
 * [[CLs limit setting/histogram fitting]]
 
